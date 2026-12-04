@@ -8,8 +8,8 @@
 ### Fine-tune, train, and deploy LLMs with complete privacy. Your AI, your data, your machine.
 
 **Products:**
-- [Langtrain Studio](https://langtrain.xyz) – Desktop app for offline LLM fine-tuning with GPU acceleration
-- [Langtrain Hub](https://langtrain.xyz) – Cloud platform for model management & deployment
+- [Langtrain Studio](https://langtrain.dev) – Desktop app for offline LLM fine-tuning with GPU acceleration
+- [Langtrain Hub](https://langtrain.dev) – Cloud platform for model management & deployment
 
 **Training Methods:** SFT, RLHF, DPO, LoRA, QLoRA
 
@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://langtrain.xyz"><img src="https://img.shields.io/badge/Website-langtrain.xyz-blue?style=flat-square" alt="Website" /></a>
-  <a href="https://langtrain.xyz/docs"><img src="https://img.shields.io/badge/Docs-Read%20Now-green?style=flat-square" alt="Documentation" /></a>
+  <a href="https://langtrain.dev"><img src="https://img.shields.io/badge/Website-langtrain.dev-blue?style=flat-square" alt="Website" /></a>
+  <a href="https://langtrain.dev/docs"><img src="https://img.shields.io/badge/Docs-Read%20Now-green?style=flat-square" alt="Documentation" /></a>
   <a href="https://twitter.com/LangtrainAI"><img src="https://img.shields.io/badge/Twitter-@LangtrainAI-1DA1F2?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
   <a href="https://www.linkedin.com/company/langtrain/"><img src="https://img.shields.io/badge/LinkedIn-Langtrain-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>

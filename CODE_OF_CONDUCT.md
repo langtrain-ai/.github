@@ -10,6 +10,6 @@ and discriminatory language aren't tolerated.
 
 ## Reporting
 
-Email **support@langtrain.xyz** (subject: "Code of conduct") with what happened, where, and any links.
+Email **support@langtrain.dev** (subject: "Code of conduct") with what happened, where, and any links.
 Reports are read only by the maintainers and kept confidential. Maintainers may
 remove content, or block anyone who breaks this code, from the organization.

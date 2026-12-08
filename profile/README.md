@@ -22,7 +22,9 @@
 <p align="center">
   <a href="https://langtrain.dev"><img src="https://img.shields.io/badge/Website-langtrain.dev-blue?style=flat-square" alt="Website" /></a>
   <a href="https://langtrain.dev/docs"><img src="https://img.shields.io/badge/Docs-Read%20Now-green?style=flat-square" alt="Documentation" /></a>
-  <a href="https://twitter.com/LangtrainAI"><img src="https://img.shields.io/badge/Twitter-@LangtrainAI-1DA1F2?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
-  <a href="https://www.linkedin.com/company/langtrain/"><img src="https://img.shields.io/badge/LinkedIn-Langtrain-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/LangtrainAI"><img src="https://img.shields.io/badge/X-@LangtrainAI-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/company/langtrain"><img src="https://img.shields.io/badge/LinkedIn-Langtrain-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@langtrain-dev"><img src="https://img.shields.io/badge/YouTube-@langtrain--dev-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://huggingface.co/Langtrain"><img src="https://img.shields.io/badge/Hugging%20Face-Langtrain-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
 

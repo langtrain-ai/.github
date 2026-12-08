@@ -1,7 +1,7 @@
 # Code of conduct
 
 This applies to every repository, issue, pull request and discussion in
-[langtrain-ai](https://github.com/langtrain-ai).
+[langtrain-ai](https://github.com/langtrain-dev).
 
 We follow the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
 In short: be respectful and constructive, assume good intent, and keep

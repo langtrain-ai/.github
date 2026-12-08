@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langtrain-ai/.github/main/static/langtrain-black-background.png">
-    <img alt="Langtrain" src="https://raw.githubusercontent.com/langtrain-ai/.github/main/static/langtrain-white-background.png" width="400" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langtrain-dev/.github/main/static/langtrain-black-background.png">
+    <img alt="Langtrain" src="https://raw.githubusercontent.com/langtrain-dev/.github/main/static/langtrain-white-background.png" width="400" />
   </picture>
 </div>
 

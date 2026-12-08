@@ -1,7 +1,7 @@
 # Contributing to Langtrain
 
 Thanks for helping. This guide applies to every repository in
-[langtrain-ai](https://github.com/langtrain-ai) unless the repository has its
+[langtrain-ai](https://github.com/langtrain-dev) unless the repository has its
 own CONTRIBUTING.md.
 
 ## Workflow
